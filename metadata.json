@@ -1,0 +1,5 @@
+{
+  "name": "Student Success Analyzer",
+  "description": "An interactive dashboard that explores a student performance dataset, providing AI-powered insights and visual analytics on study habits and grades.",
+  "requestFramePermissions": []
+}
